@@ -18,9 +18,6 @@ Luna 将日常对话、知识检索和复杂任务执行集成在同一个桌面
   <img src="asset/9.jpg" alt="Luna AI 桌面助理界面" width="100%" />
 </p>
 
-<details>
-<summary>查看更多界面截图</summary>
-
 <p align="center">
   <img src="asset/2.jpg" alt="Luna AI 界面截图 1" width="49%" />
   <img src="asset/1.jpg" alt="Luna AI 界面截图 2" width="49%" />
@@ -33,8 +30,6 @@ Luna 将日常对话、知识检索和复杂任务执行集成在同一个桌面
   <img src="asset/5.jpg" alt="Luna AI 界面截图 5" width="49%" />
   <img src="asset/6.jpg" alt="Luna AI 界面截图 6" width="49%" />
 </p>
-
-</details>
 
 ## 核心功能
 
