@@ -108,3 +108,7 @@ Luna 采用前后端解耦的桌面应用架构。
 ## 开发规范
 
 参与开发前，请阅读并遵守 [`agent.md`](agent.md) 中定义的项目规范、协作约束与编码边界。
+
+## 许可证
+
+本项目中 Yilena 拥有相应权利的原创源代码及文档采用 [MIT License](LICENSE)。第三方代码、依赖、模型及其他非原创素材仍适用其各自授权，未核实来源的材料不属于本次 MIT 授权范围。具体范围及例外见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
