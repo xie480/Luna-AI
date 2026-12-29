@@ -2,6 +2,8 @@
 
 # Luna AI
 
+[简体中文](README.md) · [English](README.en.md)
+
 **本地优先的全栈 AI 桌面助理**
 
 陪伴式人格 · 长期记忆 · 智能规划 · 可恢复任务执行
