@@ -1,8 +1,8 @@
 <div align="center">
 
-# Luna AI
+<h1 align="center">Luna AI</h1>
 
-[简体中文](README.md) · [English](README.en.md)
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
 **本地优先的全栈 AI 桌面助理**
 
